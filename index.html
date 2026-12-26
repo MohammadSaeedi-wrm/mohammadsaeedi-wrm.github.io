@@ -395,6 +395,7 @@ a.ca:hover b::after{opacity:1; transform:none}
                    radial-gradient(760px 400px at 92% 108%, rgba(11,122,90,.38), transparent 60%)}
 .awards-band .wrap{position:relative; z-index:1}
 .awards{display:grid; grid-template-columns:1fr 1fr; gap:24px}
+.award.wide{grid-column:1 / -1}
 .award{position:relative; background:rgba(255,255,255,.055); border:1px solid rgba(255,255,255,.14);
   border-radius:var(--r-lg); padding:30px 30px 32px; overflow:hidden; backdrop-filter:blur(6px);
   transition:transform .2s, border-color .2s, background .2s}
@@ -530,6 +531,17 @@ footer a{color:#A9B2BF} footer a:hover{color:#fff}
         <p class="sub" style="color:rgba(255,255,255,.72)">Competitive research funding and recognition for peer-review contributions to the field.</p>
       </div>
       <div class="awards rv">
+        <article class="award wide">
+          <div class="atop">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.8s6.2 6.6 6.2 11.4a6.2 6.2 0 0 1-12.4 0C5.8 9.4 12 2.8 12 2.8z"/><path d="M8.9 14.4a3.1 3.1 0 0 0 3.1 3.1"/>
+            </svg>
+            <span class="ayear">2026</span>
+          </div>
+          <h3>Horton Research Grant</h3>
+          <p class="aissuer">American Geophysical Union (AGU)</p>
+          <p class="adesc">Established in 1983 and awarded annually to up to three Ph.D. students to support research in hydrology and water resources. The grant supports my doctoral research at Johns Hopkins University, integrating process-based hydrological modeling, Earth observations, and physics-informed deep learning for precipitation estimation and uncertainty quantification.</p>
+        </article>
         <article class="award">
           <div class="atop">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -934,6 +946,7 @@ footer a{color:#A9B2BF} footer a:hover{color:#fff}
         <h3 style="font-size:20px; margin-bottom:24px">Awards &amp; honors</h3>
         <div class="card" style="margin-bottom:24px">
           <ul class="ul">
+            <li>Horton Research Grant, American Geophysical Union (AGU) — 2026</li>
             <li>Research Grant Awardee, Virginia Space Grant Consortium (VSGC) / NASA — 2026</li>
             <li>Vadose Zone Journal Outstanding Reviewer — 2024</li>
           </ul>
